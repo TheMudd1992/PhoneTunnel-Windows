@@ -22,8 +22,9 @@ Google's use of data is described in its privacy policy: https://policies.google
 - **Foreground service**: keeps the proxy running while you use another app.
 - **Notifications**: shows that the proxy is running and lets you stop it.
 - **Advertising ID (AD_ID)**: used by AdMob for ads.
+- **Storage (Android 8 and 9 only)**: lets the app save the PC app zip to your Downloads folder when you tap the download button. The app does not read or send any other files.
 
-PhoneTunnel does not request location, contacts, camera, microphone, or storage access.
+PhoneTunnel does not request location, contacts, camera, or microphone access.
 
 ## Children
 
