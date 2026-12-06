@@ -1,4 +1,4 @@
-# Privacy Policy for PhoneTunnel
+﻿# Privacy Policy for PhoneTunnel
 
 Last updated: 2026-12-06
 
@@ -35,4 +35,4 @@ If we change this policy, we will update the date above and, where appropriate, 
 
 ## Contact
 
-Questions or requests: open an issue at https://github.com/stephenlundstrom1992/PhoneTunnel-Windows/issues
+Questions or requests: open an issue at https://github.com/TheMudd1992/PhoneTunnel-Windows/issues
